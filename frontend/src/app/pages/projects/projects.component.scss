@@ -1,0 +1,29 @@
+.project-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 420px;
+}
+
+/* Mantiene los iconos de acción alineados en una sola fila. */
+.mat-column-action {
+  width: 160px;
+  min-width: 160px;
+  white-space: nowrap;
+}
+
+.actions-cell {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 2px;
+}
+
+.actions-cell button {
+  flex: 0 0 auto;
+}
+
+.no-data-message {
+  margin-left: 16px;
+}
